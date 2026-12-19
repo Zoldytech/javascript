@@ -1,7 +1,7 @@
 {
   "name": "@zoldytech/javascript",
   "type": "module",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Zoldytech's JavaScript/TypeScript standards: SonarQube-compatible ESLint presets (Next.js, NestJS, React+Vite, plain JS/TS) plus shared Prettier and tsconfig configs.",
   "license": "MIT",
   "homepage": "https://github.com/Zoldytech/javascript#readme",
@@ -50,21 +50,22 @@
     "typescript": ">=5"
   },
   "dependencies": {
-    "@antfu/eslint-config": "^9.1.0",
-    "@eslint-react/eslint-plugin": "^5.14.5",
-    "@next/eslint-plugin-next": "^16.2.10",
-    "eslint-config-prettier": "^10.1.8",
+    "@antfu/eslint-config": "^9.5.1",
+    "@eslint-react/eslint-plugin": "^5.30.9",
+    "@next/eslint-plugin-next": "^16.5.3",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.3",
-    "eslint-plugin-sonarjs": "4.1.0",
-    "eslint-plugin-tsdoc": "^0.5.2"
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "eslint-plugin-sonarjs": "4.2.3",
+    "eslint-plugin-tsdoc": "^0.5.4"
   },
   "devDependencies": {
-    "eslint": "^10.7.0",
-    "prettier": "^3.8.1",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3"
   },
   "overrides": {
-    "katex": "^0.18.2"
+    "katex": "^0.19.1",
+    "minimatch": "^11.0.8"
   }
 }
